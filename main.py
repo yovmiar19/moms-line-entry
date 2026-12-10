@@ -7,7 +7,7 @@ to /output/entry.txt (UTF-8, no trailing newline).
 
 import os
 
-ENTRY = "Udah makan belum? Jangan bohong, Mama udah intip magic com, nasinya masih rata, belum kecentong!"
+ENTRY = "Udah makan belum? Jangan bohong, Mama udah intip magic com, nasinya masih rata, belum dicentong!"
 
 
 def main() -> None:

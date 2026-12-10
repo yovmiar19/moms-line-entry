@@ -8,7 +8,7 @@ Entry for the [make.fun bounty "Your Mom's Most Repeated Line"](https://make.fun
 
 ## The line
 
-> Udah makan belum? Jangan bohong, Mama udah intip magic com, nasinya masih rata, belum ada bekas centong!
+> Udah makan belum? Jangan bohong, Mama udah intip magic com, nasinya masih rata, belum dicentong!
 
 The sentence my mom has repeated ten thousand times — the question at every meal, and the catch: she already checked the rice cooker, the rice is still flat, no ladle mark yet. You can't lie about eating when Mama has the evidence.
 
