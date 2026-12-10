@@ -7,7 +7,7 @@ to /output/entry.txt (UTF-8, no trailing newline).
 
 import os
 
-ENTRY = "Udah makan belum? Jangan bohong, Mama udah intip magic com, nasinya masih rata, belum ada bekas centong!"
+ENTRY = "Udah makan belum? Jangan bohong, Mama udah intip magic com, nasinya masih rata, belum kecentong!"
 
 
 def main() -> None:
@@ -16,6 +16,12 @@ def main() -> None:
     out_path = os.path.join(out_dir, "entry.txt")
     with open(out_path, "w", encoding="utf-8", newline="") as f:
         f.write(ENTRY)
+    # Guard: read back and verify byte-exact output.
+    with open(out_path, "rb") as f:
+        raw = f.read()
+    assert raw == ENTRY.encode("utf-8"), "entry.txt does not match ENTRY"
+    assert 1 <= len(ENTRY) <= 200, "entry must be 1-200 chars"
+    assert not raw.endswith(b"\n"), "entry.txt must have no trailing newline"
 
 
 if __name__ == "__main__":
